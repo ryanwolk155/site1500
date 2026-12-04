@@ -1,590 +1,219 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-
-<meta name="facebook-domain-verification" content="4saw1qxfh4ennn6r91yhlg2zuoyc52" />
-  
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>JVR SERVICOS AUTOMOTIVOS E INTERMEDIACAO DE VENDAS LTDA</title>
-  <meta name="og:title" content="JVR SERVICOS AUTOMOTIVOS E INTERMEDIACAO DE VENDAS LTDA" />
-  <meta name="og:type" content="website" />
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="JVR SERVICOS AUTOMOTIVOS E INTERMEDIACAO DE VENDAS LTDA" />
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    :root {
-      --primary: #1b3a5c;
-      --accent: #e0742a;
-      --light-bg: #f5f8fa;
-      --white: #ffffff;
-      --text: #1a1f22;
-      --muted: #5a6670;
-      --border: #d8e2e8;
-      --footer-bg: #0f2236;
-    }
-
-    html { scroll-behavior: smooth; }
-
-    body {
-      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
-      color: var(--text);
-      background: var(--white);
-      line-height: 1.6;
-    }
-
-    /* NAV */
-    nav {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: var(--primary);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 0 2rem;
-      height: 60px;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
-    }
-    .nav-brand {
-      display: flex;
-      align-items: center;
-      gap: 0.6rem;
-      color: var(--white);
-      font-weight: 700;
-      font-size: 0.95rem;
-      text-decoration: none;
-    }
-    .nav-brand .logo-initial {
-      background: var(--accent);
-      color: var(--white);
-      width: 34px;
-      height: 34px;
-      border-radius: 6px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 900;
-      font-size: 1.1rem;
-      flex-shrink: 0;
-    }
-    .nav-links {
-      display: flex;
-      gap: 1.5rem;
-      list-style: none;
-    }
-    .nav-links a {
-      color: rgba(255,255,255,0.85);
-      text-decoration: none;
-      font-size: 0.9rem;
-      transition: color 0.2s;
-    }
-    .nav-links a:hover { color: var(--white); }
-    .nav-links .btn-nav {
-      background: var(--accent);
-      color: var(--white);
-      padding: 0.35rem 0.9rem;
-      border-radius: 4px;
-    }
-
-    /* HERO */
-    #home {
-      background: linear-gradient(135deg, var(--primary) 0%, #2c5d8a 100%);
-      color: var(--white);
-      padding: 5rem 2rem 4rem;
-      text-align: center;
-    }
-    #home h1 {
-      font-size: clamp(1.5rem, 4vw, 2.4rem);
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      margin-bottom: 1.2rem;
-      line-height: 1.2;
-    }
-    #home p {
-      max-width: 680px;
-      margin: 0 auto 2rem;
-      font-size: 1.05rem;
-      color: rgba(255,255,255,0.85);
-    }
-    .hero-btns {
-      display: flex;
-      gap: 1rem;
-      justify-content: center;
-      flex-wrap: wrap;
-    }
-    .btn-primary {
-      background: var(--accent);
-      color: var(--white);
-      padding: 0.7rem 1.5rem;
-      border-radius: 5px;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 0.95rem;
-      transition: background 0.2s;
-    }
-    .btn-primary:hover { background: #bf5d1d; }
-    .btn-secondary {
-      background: rgba(255,255,255,0.12);
-      color: var(--white);
-      border: 1px solid rgba(255,255,255,0.4);
-      padding: 0.7rem 1.5rem;
-      border-radius: 5px;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 0.95rem;
-      transition: background 0.2s;
-    }
-    .btn-secondary:hover { background: rgba(255,255,255,0.2); }
-
-    /* SECTIONS */
-    section { padding: 4rem 2rem; }
-    .container { max-width: 900px; margin: 0 auto; }
-    .section-label {
-      font-size: 0.75rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 0.5rem;
-    }
-    h2 {
-      font-size: clamp(1.4rem, 3vw, 1.9rem);
-      font-weight: 800;
-      color: var(--primary);
-      margin-bottom: 1.2rem;
-      line-height: 1.25;
-    }
-    p { color: var(--muted); margin-bottom: 1rem; }
-    p:last-child { margin-bottom: 0; }
-
-    /* SOBRE */
-    #sobre { background: var(--light-bg); }
-    .sobre-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 2.5rem;
-      align-items: start;
-      margin-top: 2rem;
-    }
-    @media (max-width: 640px) { .sobre-grid { grid-template-columns: 1fr; } }
-    .sobre-box {
-      background: var(--white);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 1.5rem;
-    }
-    .sobre-box h3 {
-      font-size: 0.85rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--accent);
-      margin-bottom: 0.6rem;
-      font-weight: 700;
-    }
-    .sobre-box p { font-size: 0.95rem; }
-
-    /* SERVIÇOS */
-    #servicos { background: var(--white); }
-    .services-list {
-      list-style: none;
-      margin-top: 2rem;
-      display: flex;
-      flex-direction: column;
-      gap: 0.9rem;
-    }
-    .services-list li {
-      display: flex;
-      align-items: flex-start;
-      gap: 0.8rem;
-      background: var(--light-bg);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 1rem 1.2rem;
-      font-size: 0.97rem;
-      color: var(--text);
-    }
-    .services-list li::before {
-      content: "✔";
-      color: var(--accent);
-      font-weight: 700;
-      flex-shrink: 0;
-      margin-top: 1px;
-    }
-
-    /* DADOS */
-    #dados { background: var(--light-bg); }
-    .dados-table {
-      width: 100%;
-      border-collapse: collapse;
-      margin-top: 2rem;
-      background: var(--white);
-      border-radius: 10px;
-      overflow: hidden;
-      border: 1px solid var(--border);
-    }
-    .dados-table tr { border-bottom: 1px solid var(--border); }
-    .dados-table tr:last-child { border-bottom: none; }
-    .dados-table td {
-      padding: 0.85rem 1.1rem;
-      font-size: 0.93rem;
-    }
-    .dados-table td:first-child {
-      font-weight: 700;
-      color: var(--primary);
-      width: 38%;
-      background: #eef3f7;
-    }
-    .dados-table td:last-child { color: var(--text); }
-
-    /* SÓCIOS */
-    #socios { background: var(--white); }
-    .socio-card {
-      margin-top: 2rem;
-      background: var(--light-bg);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 1.4rem 1.6rem;
-      display: flex;
-      align-items: center;
-      gap: 1rem;
-    }
-    .socio-avatar {
-      width: 50px;
-      height: 50px;
-      border-radius: 50%;
-      background: var(--accent);
-      color: var(--white);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 800;
-      font-size: 1.2rem;
-      flex-shrink: 0;
-    }
-    .socio-card h3 { font-size: 1rem; color: var(--primary); margin-bottom: 0.2rem; }
-    .socio-card p { font-size: 0.9rem; margin-bottom: 0; }
-
-    /* MISSÃO */
-    #missao { background: var(--primary); color: var(--white); }
-    #missao h2 { color: var(--white); }
-    #missao p { color: rgba(255,255,255,0.82); }
-    .missao-highlight {
-      margin-top: 2rem;
-      background: rgba(255,255,255,0.08);
-      border-left: 3px solid var(--accent);
-      border-radius: 4px;
-      padding: 1.2rem 1.4rem;
-      font-size: 0.97rem;
-      color: rgba(255,255,255,0.9);
-    }
-
-    /* CONTATO */
-    #contato-section { background: var(--light-bg); }
-    .contato-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr 1fr;
-      gap: 2rem;
-      margin-top: 2rem;
-    }
-    @media (max-width: 800px) { .contato-grid { grid-template-columns: 1fr; } }
-    .contato-card {
-      background: var(--white);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 1.4rem;
-    }
-    .contato-card h3 { font-size: 1rem; color: var(--primary); margin-bottom: 0.5rem; }
-    .contato-card p { font-size: 0.93rem; }
-    .contato-card a { color: var(--accent); text-decoration: none; }
-
-    /* FOOTER */
-    footer {
-      background: var(--footer-bg);
-      color: rgba(255,255,255,0.6);
-      padding: 2rem;
-      font-size: 0.82rem;
-      text-align: center;
-      line-height: 1.8;
-    }
-    footer strong { color: rgba(255,255,255,0.85); }
-    .footer-links {
-      margin-top: 0.8rem;
-      display: flex;
-      justify-content: center;
-      gap: 1.5rem;
-      flex-wrap: wrap;
-    }
-    .footer-links a {
-      color: rgba(255,255,255,0.5);
-      text-decoration: none;
-      font-size: 0.8rem;
-    }
-    .footer-links a:hover { color: rgba(255,255,255,0.85); }
-    .back-top {
-      display: inline-block;
-      margin-top: 1rem;
-      background: var(--accent);
-      color: var(--white);
-      padding: 0.35rem 0.8rem;
-      border-radius: 4px;
-      text-decoration: none;
-      font-size: 0.8rem;
-    }
-
-    /* MODAL */
-    .modal-overlay {
-      display: none;
-      position: fixed;
-      inset: 0;
-      background: rgba(0,0,0,0.55);
-      z-index: 200;
-      align-items: center;
-      justify-content: center;
-      padding: 1rem;
-    }
-    .modal-overlay.active { display: flex; }
-    .modal-box {
-      background: var(--white);
-      border-radius: 10px;
-      max-width: 660px;
-      width: 100%;
-      max-height: 85vh;
-      overflow-y: auto;
-      padding: 2rem;
-      position: relative;
-    }
-    .modal-box h2 { font-size: 1.2rem; margin-bottom: 1rem; }
-    .modal-box h3 { font-size: 0.95rem; color: var(--accent); margin: 1.2rem 0 0.4rem; }
-    .modal-box p, .modal-box li { font-size: 0.88rem; color: var(--muted); }
-    .modal-box ul { padding-left: 1.2rem; }
-    .modal-close {
-      position: absolute;
-      top: 1rem; right: 1rem;
-      background: none; border: none;
-      font-size: 1.3rem; cursor: pointer; color: var(--muted);
-    }
-
-    /* MOBILE NAV */
-    @media (max-width: 600px) {
-      .nav-links { display: none; }
-      nav { padding: 0 1rem; }
-    }
-  </style>
-</head>
-<body>
-
-<!-- NAV -->
-<nav id="home">
-  <a class="nav-brand" href="#home">
-    <span class="logo-initial">J</span>
-    JVR SERVIÇOS AUTOMOTIVOS
-  </a>
-  <ul class="nav-links">
-    <li><a href="#home">Home</a></li>
-    <li><a href="#sobre">Sobre</a></li>
-    <li><a href="#servicos">Serviços</a></li>
-    <li><a href="#dados">Dados oficiais</a></li>
-    <li><a href="https://wa.me/5537958269506?text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." class="btn-nav" target="_blank" rel="noopener">Contato</a></li>
-  </ul>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MARINA ABACKERLI LOTT | MARINA ABACKERLI LOTT — CNPJ 32.175.281/0001-00</title>
+<meta name="description" content="MARINA ABACKERLI LOTT - CNPJ 32.175.281/0001-00. Envasamento e empacotamento sob contrato, em SANTA CRUZ DAS PALMEIRAS/SP. Endereço: R GLORIA 168, Bairro JARDIM KENNEDY, SANTA CRUZ DAS PALMEIRAS – SP, CEP 13650-000. Telefone: (11) 99999-9999.">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2232%22%20fill%3D%22%23e6572f%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2242%22%20font-size%3D%2228%22%20font-family%3D%22Georgia%2Cserif%22%20font-weight%3D%22700%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%3EMA%3C%2Ftext%3E%3C%2Fsvg%3E">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="MARINA ABACKERLI LOTT — MARINA ABACKERLI LOTT">
+<meta property="og:description" content="MARINA ABACKERLI LOTT - CNPJ 32.175.281/0001-00. Envasamento e empacotamento sob contrato, em SANTA CRUZ DAS PALMEIRAS/SP. Endereço: R GLORIA 168, Bairro JARDIM KENNEDY, SANTA CRUZ DAS PALMEIRAS – SP, CEP 13650-000. Telefone: (11) 99999-9999.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"MARINA ABACKERLI LOTT","legalName":"MARINA ABACKERLI LOTT","taxID":"32.175.281/0001-00","vatID":"32175281000100","foundingDate":"2018-12-04","description":"Envasamento e empacotamento sob contrato — MARINA ABACKERLI LOTT","telephone":"+5511999999999","email":"contato@rin.com.br","url":"https://pmaasa.com/gerador-site/","address":{"@type":"PostalAddress","streetAddress":"R GLORIA 168","addressLocality":"SANTA CRUZ DAS PALMEIRAS","addressRegion":"SP","postalCode":"13650-000","addressCountry":"BR"},"founder":{"@type":"Person","name":"MARINA ABACKERLI LOTT"},"areaServed":"SANTA CRUZ DAS PALMEIRAS, SP","knowsAbout":"Envasamento e empacotamento sob contrato (CNAE 82.92-0-00)"}</script>
+<style>*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--navy:#101b33;--navy-dark:#0a1224;--cream:#f4f1ea;--ink:#1b1f2b;--coral:#e6572f;--coral-dark:#c8451f;--white:#ffffff;--text:#3b3c42;--muted:#6c6e78;--border:#e2ded2}
+html{scroll-behavior:smooth}
+body{font-family:Helvetica Neue,Segoe UI,system-ui,sans-serif;color:var(--text);background:var(--white);line-height:1.65}
+h1,h2,h3,.nav-brand,.logo-initial{font-family:Georgia,Times New Roman,serif}
+nav{position:sticky;top:0;z-index:100;background:var(--navy-dark);display:flex;align-items:center;justify-content:space-between;padding:0 2rem;height:64px;box-shadow:0 2px 10px rgba(0,0,0,.25);border-bottom:3px solid var(--coral)}
+.nav-brand{display:flex;align-items:center;gap:.7rem;color:var(--white);font-weight:700;font-size:.95rem;text-decoration:none}
+.nav-brand .logo-initial{background:var(--coral);color:var(--white);width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:1.1rem}
+.nav-links{display:flex;align-items:center;gap:1.6rem;list-style:none}
+.nav-links a{color:rgba(255,255,255,.78);text-decoration:none;font-size:.88rem}
+.nav-links a:hover{color:var(--coral)}
+.nav-links .btn-nav{background:var(--coral);color:var(--white);padding:.4rem 1rem;border-radius:4px;font-weight:700}
+.nav-links .btn-nav:hover{background:var(--coral-dark);color:var(--white)}
+#home{background:repeating-linear-gradient(135deg,rgba(255,255,255,.03) 0,rgba(255,255,255,.03) 2px,transparent 2px,transparent 26px),linear-gradient(160deg,var(--ink),var(--navy));color:var(--white);padding:5rem 2rem 4rem;text-align:center}
+#home .eyebrow{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--white);background:var(--coral);padding:.35rem .9rem;border-radius:4px;margin-bottom:1.1rem}
+#home h1{font-size:clamp(1.5rem,4.2vw,2.4rem);font-weight:700;margin-bottom:.6rem;line-height:1.25}
+#home .razao-hero{font-size:1.05rem;opacity:.9;margin-bottom:1rem;font-weight:500}
+#home p{max-width:720px;margin:0 auto .8rem;font-size:1.05rem;color:rgba(255,255,255,.82)}
+.hero-contact{display:flex;flex-wrap:wrap;justify-content:center;gap:1.2rem 2rem;margin:1.6rem auto 0;max-width:800px}
+.hero-contact-item{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:8px;padding:.9rem 1.4rem;min-width:200px}
+.hero-contact-item .label{font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;opacity:.75;margin-bottom:.25rem}
+.hero-contact-item .value{font-size:1.15rem;font-weight:700}
+.hero-contact-item a{color:#fff;text-decoration:none}
+.hero-contact-item a:hover{text-decoration:underline}
+.hero-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-top:2rem}
+.btn-primary{background:var(--coral);color:var(--white);padding:.8rem 1.7rem;border-radius:4px;text-decoration:none;font-weight:700;font-size:.95rem}
+.btn-primary:hover{background:var(--coral-dark);color:var(--white)}
+.btn-secondary{background:transparent;color:var(--white);border:1px solid rgba(255,255,255,.5);padding:.8rem 1.7rem;border-radius:4px;text-decoration:none;font-weight:600;font-size:.95rem}
+.btn-secondary:hover{background:rgba(255,255,255,.1)}
+section{padding:4.2rem 2rem}
+.container{max-width:920px;margin:0 auto}
+.section-label{font-size:.72rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--coral-dark);margin-bottom:.6rem}
+h2{font-size:clamp(1.4rem,3vw,1.95rem);font-weight:700;color:var(--ink);margin-bottom:1.3rem}
+p{color:var(--muted);margin-bottom:1rem}
+#sobre{background:var(--cream)}
+.sobre-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin-top:2rem}
+@media(max-width:640px){.sobre-grid{grid-template-columns:1fr}}
+.sobre-box{background:var(--white);border:1px solid var(--border);border-left:4px solid var(--coral);border-radius:4px;padding:1.5rem}
+.sobre-box h3{font-size:.82rem;text-transform:uppercase;letter-spacing:.09em;color:var(--coral-dark);margin-bottom:.7rem;font-weight:800}
+.addr-box{background:var(--white);border:1px solid var(--border);border-radius:6px;padding:1.4rem;margin-top:1.5rem}
+.addr-box strong{display:block;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--coral-dark);margin-bottom:.5rem}
+.addr-box .addr-line{font-size:1.05rem;color:var(--ink);line-height:1.5}
+#servicos{background:var(--white)}
+.services-list{list-style:none;margin-top:2rem;display:flex;flex-direction:column;gap:.85rem}
+.services-list li{display:flex;align-items:flex-start;gap:.9rem;background:var(--cream);border:1px solid var(--border);border-radius:6px;padding:1.1rem 1.3rem}
+.services-list li::before{content:'▸';color:var(--coral);font-weight:700;font-size:1.1rem;line-height:1.4}
+#dados{background:var(--cream)}
+table{width:100%;border-collapse:collapse;background:var(--white);border:1px solid var(--border);border-radius:6px;overflow:hidden;margin-top:1.5rem}
+td{padding:.85rem 1.1rem;border-bottom:1px solid var(--border);font-size:.9rem}
+td:first-child{font-weight:700;color:var(--ink);width:38%;background:rgba(0,0,0,.02)}
+tr:last-child td{border-bottom:0}
+#quadro{background:var(--white)}
+.titular-card{display:flex;align-items:center;gap:1.4rem;background:var(--cream);border:1px solid var(--border);border-radius:8px;padding:1.6rem;margin-top:1.5rem}
+.titular-card .logo-initial{background:var(--coral);color:var(--white);width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:1.4rem;flex-shrink:0}
+#missao{background:var(--cream)}
+.missao-box{background:var(--white);border:1px solid var(--border);border-left:4px solid var(--coral);border-radius:4px;padding:1.8rem;margin-top:1.5rem}
+#contato{background:var(--white)}
+.contato-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem;margin-top:1.8rem}
+.contato-card{background:var(--cream);border:1px solid var(--border);border-radius:6px;padding:1.5rem}
+.contato-card h3{font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;color:var(--coral-dark);margin-bottom:.6rem;font-weight:800}
+.contato-card .big-phone{font-size:1.35rem;font-weight:700;color:var(--ink);margin:.3rem 0}
+.contato-card a{color:var(--coral-dark);text-decoration:none;font-weight:600}
+.contato-card a:hover{text-decoration:underline}
+.contato-card .addr-full{font-size:.98rem;line-height:1.55;color:var(--ink)}
+footer{background:var(--ink);color:rgba(255,255,255,.78);padding:2.8rem 2rem;font-size:.85rem;line-height:1.85;text-align:center}
+footer strong{color:var(--white);font-size:1.05rem}
+.footer-razao{margin-bottom:.8rem}
+.footer-links{margin-top:1.4rem;display:flex;gap:1.5rem;justify-content:center;flex-wrap:wrap}
+footer a{color:rgba(255,255,255,.7);text-decoration:none}
+footer a:hover{color:var(--coral)}
+.modal-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.6);align-items:center;justify-content:center;padding:1.5rem;z-index:200}
+.modal-overlay.active{display:flex}
+.modal-box{background:var(--white);max-width:560px;max-height:85vh;overflow:auto;padding:2rem;border-radius:8px;position:relative}
+.modal-close{position:absolute;top:1rem;right:1rem;background:none;border:0;font-size:1.3rem;cursor:pointer;color:var(--muted)}
+.wa-float{position:fixed;right:1.2rem;bottom:1.2rem;z-index:150;background:#25d366;color:#fff;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.3);text-decoration:none}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+.phone-float{position:fixed;right:1.2rem;bottom:5.2rem;z-index:150;background:var(--coral);color:#fff;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.3);text-decoration:none;font-size:1.4rem}
+@media(max-width:700px){nav{padding:0 1rem}.nav-links a:not(.btn-nav){display:none}#home{padding:3.8rem 1.2rem}.hero-contact{flex-direction:column;align-items:center}}</style>
+</head><body>
+<nav><a class="nav-brand" href="#home"><span class="logo-initial">MA</span>MARINA ABACKERLI LOTT</a><ul class="nav-links"><li><a href="#home">Home</a></li>
+<li><a href="#sobre">Sobre</a></li>
+<li><a href="#servicos">Atividades</a></li>
+<li><a href="#dados">Dados oficiais</a></li>
+<li><a class="btn-nav" href="#contato">Contato</a></li>
+</ul>
 </nav>
-
-<!-- HERO -->
-<section id="hero-section">
-  <div id="home" style="padding:5rem 2rem 4rem; background:linear-gradient(135deg, #1b3a5c 0%, #2c5d8a 100%); color:#fff; text-align:center;">
-    <h1>JVR SERVIÇOS AUTOMOTIVOS E INTERMEDIAÇÃO DE VENDAS LTDA</h1>
-    <p>Nossa missão é atuar com excelência em serviços automotivos e intermediação de negócios, oferecendo soluções confiáveis, atendimento responsável e processos bem estruturados para clientes e parceiros em Eusébio/CE e região.</p>
-    <p style="color:rgba(255,255,255,0.85); max-width:680px; margin:0 auto 2rem;">Nosso compromisso é transformar conhecimento técnico, organização e proximidade no atendimento em resultados consistentes, sempre com foco em qualidade, transparência e crescimento sustentável.</p>
-    <div class="hero-btns">
-      <a href="#servicos" class="btn-primary">Ver serviços</a>
-      <a href="https://wa.me/5537958269506?text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." class="btn-secondary" target="_blank" rel="noopener">Chamar no WhatsApp</a>
-    </div>
-  </div>
-</section>
-
-<!-- SOBRE -->
-<section id="sobre">
-  <div class="container">
-    <div class="section-label">QUEM SOMOS?</div>
-    <h2>Quem somos</h2>
-    <p>A <strong>JVR SERVICOS AUTOMOTIVOS E INTERMEDIACAO DE VENDAS LTDA</strong>, registrada sob o CNPJ 63.310.911/0001-35 e com início de atividades em 22/10/2025, está localizada em Eusébio/CE.</p>
-    <p>A empresa atua no segmento de intermediação e agenciamento de serviços e negócios em geral, além de prestar serviços de instalação, manutenção e reparação de acessórios para veículos automotores. Conforme seu cadastro público, é uma empresa constituída como Sociedade Empresária Limitada, enquadrada como Micro Empresa.</p>
-    <div class="sobre-grid">
-      <div class="sobre-box">
-        <h3>Nossa atuação</h3>
-        <p>Nosso trabalho é conduzido com responsabilidade, clareza e atenção às necessidades de cada cliente. Buscamos unir experiência, organização e atendimento próximo para entregar soluções coerentes com a realidade de cada projeto, tanto na intermediação de negócios quanto no suporte automotivo.</p>
-      </div>
-      <div class="sobre-box">
-        <h3>Endereço cadastral</h3>
-        <p>Avenida Eusebio de Queiroz, 4569 — A<br>Centro<br>Eusébio – CE, CEP 61760-046</p>
-        <p style="margin-top:0.8rem;">Na JVR SERVIÇOS AUTOMOTIVOS, valorizamos relações transparentes, comunicação objetiva e compromisso com resultados consistentes.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- SERVIÇOS -->
-<section id="servicos">
-  <div class="container">
-    <div class="section-label">O QUE FAZEMOS</div>
-    <h2>Nossos serviços</h2>
-    <ul class="services-list">
-      <li>Intermediação e agenciamento de serviços e negócios em geral</li>
-      <li>Instalação, manutenção e reparação de acessórios para veículos automotores</li>
-      <li>Atendimento profissional e personalizado</li>
-      <li>Qualidade e confiança em cada processo</li>
-      <li>Suporte e agilidade para clientes e parceiros</li>
-      <li>Processos comerciais estruturados e transparentes</li>
-    </ul>
-  </div>
-</section>
-
-<!-- DADOS OFICIAIS -->
-<section id="dados">
-  <div class="container">
-    <div class="section-label">REGISTRO PÚBLICO</div>
-    <h2>Dados oficiais</h2>
-    <table class="dados-table">
-      <tr><td>Razão Social</td><td>Jvr Servicos Automotivos e Intermediacao de Vendas LTDA</td></tr>
-      <tr><td>CNPJ</td><td>63.310.911/0001-35</td></tr>
-      <tr><td>Data de Abertura</td><td>22/10/2025</td></tr>
-      <tr><td>Porte</td><td>Micro Empresa</td></tr>
-      <tr><td>Natureza Jurídica</td><td>Sociedade Empresária Limitada</td></tr>
-      <tr><td>Opção pelo MEI</td><td>Não</td></tr>
-      <tr><td>Capital Social</td><td>R$ 15.000,00</td></tr>
-      <tr><td>Tipo</td><td>Matriz</td></tr>
-      <tr><td>Situação Cadastral</td><td>Ativa</td></tr>
-      <tr><td>Data da Situação</td><td>22/10/2025</td></tr>
-      <tr><td>Atividade Principal (CNAE)</td><td>74.90-1-04 — Atividades de intermediação e agenciamento de serviços e negócios em geral, exceto imobiliários</td></tr>
-      <tr><td>Atividade Secundária (CNAE)</td><td>45.20-0-07 — Serviços de instalação, manutenção e reparação de acessórios para veículos automotores</td></tr>
-      <tr><td>Endereço</td><td>Avenida Eusebio de Queiroz, 4569, A — Centro, Eusébio – CE, CEP 61760-046</td></tr>
-      <tr><td>Telefone</td><td>(37) 95826-9506</td></tr>
-    </table>
-  </div>
-</section>
-
-<!-- SÓCIOS -->
-<section id="socios">
-  <div class="container">
-    <div class="section-label">QUADRO SOCIETÁRIO</div>
-    <h2>Sócios e administradores</h2>
-    <div class="socio-card">
-      <div class="socio-avatar">J</div>
-      <div>
-        <h3>Joao Victor de Aquino Bessa</h3>
-        <p>Sócio-Administrador — Qualificação do responsável pela empresa: Sócio-Administrador</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- MISSÃO -->
-<section id="missao">
-  <div class="container">
-    <div class="section-label" style="color:rgba(255,255,255,0.6);">NOSSA MISSÃO</div>
-    <h2>Nossa missão</h2>
-    <p>A missão da Jvr Servicos Automotivos e Intermediacao de Vendas LTDA é atuar com excelência em serviços automotivos e intermediação de negócios, oferecendo soluções confiáveis, atendimento responsável e processos bem estruturados para clientes e parceiros em Eusébio/CE e região.</p>
-    <div class="missao-highlight">
-      Nosso compromisso é transformar conhecimento técnico, organização e proximidade no atendimento em resultados consistentes, sempre com foco em qualidade, transparência e crescimento sustentável.
-    </div>
-  </div>
-</section>
-
-<!-- CONTATO -->
-<section id="contato-section">
-  <div class="container">
-    <div class="section-label">FALE CONOSCO</div>
-    <h2>Contato</h2>
-    <div class="contato-grid">
-      <div class="contato-card">
-        <h3>📧 Telefone</h3>
-        <p><a href="tel:+5537958269506">(37) 95826-9506</a></p>
-      </div>
-      <div class="contato-card">
-        <h3>💬 WhatsApp</h3>
-        <p><a href="https://wa.me/5537958269506?text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">Chamar no WhatsApp →</a></p>
-      </div>
-      <div class="contato-card">
-        <h3>✉️ E-mail</h3>
-        <p><a href="mailto:contato@jvrservicosautomotivosevendasltda.com.br">contato@jvrservicosautomotivosevendasltda.com.br</a></p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer>
-  <strong>JVR SERVICOS AUTOMOTIVOS E INTERMEDIACAO DE VENDAS LTDA</strong><br>
-  CNPJ: 63.310.911/0001-35 | Data de Abertura: 22/10/2025 | Porte: Micro Empresa | Natureza Jurídica: Sociedade Empresária Limitada | Situação Cadastral: ATIVA | Tipo: MATRIZ | Capital Social: R$ 15.000,00 | Endereço: Avenida Eusebio de Queiroz, 4569, A, Centro, Eusébio – CE, CEP 61760-046 | E-mail: contato@jvrservicosautomotivosevendasltda.com.br<br><br>
-  ©️ 2026 Jvr Servicos Automotivos e Intermediacao de Vendas LTDA. Todos os direitos reservados.
-  <div class="footer-links">
-    <a href="#" id="privacy-link">Política de Privacidade</a>
-    <a href="#home" class="back-top">Voltar ao topo ↑</a>
-  </div>
-</footer>
-
-<!-- MODAL PRIVACIDADE -->
-<div class="modal-overlay" id="privacy-modal">
-  <div class="modal-box">
-    <button class="modal-close" id="modal-close-btn">✕</button>
-    <h2>Política de Privacidade</h2>
-    <p><strong>JVR SERVICOS AUTOMOTIVOS E INTERMEDIACAO DE VENDAS LTDA</strong><br>
-    CNPJ: 63.310.911/0001-35<br>
-    Endereço: Avenida Eusebio de Queiroz, 4569, A, Centro, Eusébio – CE, CEP 61760-046</p>
-
-    <h3>1. Finalidade</h3>
-    <p>Esta Política de Privacidade descreve como a Jvr Servicos Automotivos e Intermediacao de Vendas LTDA coleta, utiliza, armazena e protege dados pessoais de clientes, parceiros, fornecedores e usuários que interagem conosco por meio de nossos canais de comunicação ou durante a contratação e execução de nossos serviços.</p>
-
-    <h3>2. Dados Coletados</h3>
-    <p>Coletamos apenas os dados necessários para as finalidades descritas nesta política, incluindo:</p>
-    <ul>
-      <li>Nome, e-mail, telefone, dados profissionais e informações empresariais (CPF ou CNPJ), quando necessário;</li>
-      <li>Registros de comunicação, contratos, propostas e histórico de atendimento;</li>
-      <li>Dados de navegação (quando aplicável), conforme políticas das plataformas utilizadas.</li>
-    </ul>
-
-    <h3>3. Uso dos Dados</h3>
-    <p>Os dados pessoais coletados são utilizados para:</p>
-    <ul>
-      <li>Prestação e gestão dos serviços contratados;</li>
-      <li>Comunicação operacional, administrativa e contratual;</li>
-      <li>Cumprimento de obrigações legais e regulatórias;</li>
-      <li>Melhoria contínua dos serviços e processos internos.</li>
-    </ul>
-
-    <h3>4. Compartilhamento de Dados</h3>
-    <p>Não comercializamos dados pessoais. O compartilhamento ocorre apenas com parceiros essenciais à execução dos serviços, mediante confidencialidade, ou quando exigido por lei, ordem judicial ou autoridade competente.</p>
-
-    <h3>5. Direitos do Titular (LGPD)</h3>
-    <p>Nos termos da LGPD (Lei nº 13.709/2018), o titular pode solicitar confirmação de tratamento, acesso, correção, anonimização, bloqueio, eliminação, portabilidade e revogação de consentimentos.</p>
-
-    <h3>6. Armazenamento e Segurança</h3>
-    <p>Adotamos medidas técnicas e administrativas adequadas para proteger os dados pessoais contra acessos não autorizados, perdas ou divulgações indevidas.</p>
-
-    <h3>7. Contato</h3>
-    <p>📞 Telefone: (37) 95826-9506<br>✉️ E-mail: contato@jvrservicosautomotivosevendasltda.com.br</p>
-
-    <p style="margin-top:1.2rem; font-size:0.8rem;">JVR SERVICOS AUTOMOTIVOS E INTERMEDIACAO DE VENDAS LTDA — CNPJ 63.310.911/0001-35 — ©️ 2026. Todos os direitos reservados.</p>
-  </div>
+<section id="home"><div class="eyebrow">Envasamento e empacotamento sob contrato</div>
+<h1>MARINA ABACKERLI LOTT</h1>
+<div class="razao-hero">MARINA ABACKERLI LOTT — CNPJ 32.175.281/0001-00</div>
+<p>Empresa sediada em <strong>SANTA CRUZ DAS PALMEIRAS/SP</strong>. Atendimento e informações oficiais de <strong>MARINA ABACKERLI LOTT</strong>.</p>
+<div class="hero-contact"><div class="hero-contact-item"><div class="label">Telefone</div>
+<div class="value"><a href="tel:+5511999999999">(11) 99999-9999</a></div>
 </div>
-
-<script>
-  const privacyLink = document.getElementById('privacy-link');
-  const privacyModal = document.getElementById('privacy-modal');
-  const modalCloseBtn = document.getElementById('modal-close-btn');
-
-  privacyLink.addEventListener('click', (e) => {
-    e.preventDefault();
-    privacyModal.classList.add('active');
-  });
-  modalCloseBtn.addEventListener('click', () => {
-    privacyModal.classList.remove('active');
-  });
-  privacyModal.addEventListener('click', (e) => {
-    if (e.target === privacyModal) privacyModal.classList.remove('active');
-  });
-</script>
-
-</body>
-</html>
+<div class="hero-contact-item"><div class="label">Endereço</div>
+<div class="value" style="font-size:.95rem">R GLORIA 168<br>Bairro JARDIM KENNEDY – SANTA CRUZ DAS PALMEIRAS – SP</div>
+</div>
+<div class="hero-contact-item"><div class="label">Razão Social</div>
+<div class="value" style="font-size:.95rem">MARINA ABACKERLI LOTT</div>
+</div>
+</div>
+<div class="hero-btns"><a class="btn-primary" href="#contato">Falar com a empresa</a><a class="btn-secondary" href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">WhatsApp</a><a class="btn-secondary" href="#dados">Ver dados oficiais</a></div>
+</section>
+<section id="sobre"><div class="container"><div class="section-label">Quem somos</div>
+<h2>MARINA ABACKERLI LOTT</h2>
+<p><strong>MARINA ABACKERLI LOTT</strong> (CNPJ 32.175.281/0001-00) é uma empresa regularmente constituída, com sede em SANTA CRUZ DAS PALMEIRAS/SP.</p>
+<p>A empresa <strong>MARINA ABACKERLI LOTT</strong> foi fundada em 04/12/2018 e atua principalmente com envasamento e empacotamento sob contrato (CNAE 82.92-0-00). Situação cadastral atual: <strong>ATIVA</strong>.</p>
+<p>Além da atividade principal, <strong>MARINA ABACKERLI LOTT</strong> também possui as seguintes atividades secundárias cadastradas: 82.99-7-99 — Outras atividades de serviços prestados principalmente às empresas não especificadas anteriormente.</p>
+<p>Conforme registro público, <strong>MARINA ABACKERLI LOTT</strong> é enquadrada como MICRO EMPRESA e possui natureza jurídica de Empresário (Individual).</p>
+<div class="sobre-grid"><div class="sobre-box"><h3>Nossa atuação</h3>
+<p><strong>MARINA ABACKERLI LOTT</strong> tem como atividade principal: Envasamento e empacotamento sob contrato (CNAE 82.92-0-00).</p>
+</div>
+<div class="sobre-box"><h3>Identificação</h3>
+<p><strong>Razão Social:</strong> MARINA ABACKERLI LOTT<br><strong>CNPJ:</strong> 32.175.281/0001-00<br><strong>Situação:</strong> ATIVA</p>
+</div>
+</div>
+<div class="addr-box"><strong>Endereço completo de MARINA ABACKERLI LOTT</strong><div class="addr-line">R GLORIA 168</div>
+<div class="addr-line">Bairro JARDIM KENNEDY – SANTA CRUZ DAS PALMEIRAS – SP</div>
+<div class="addr-line">CEP 13650-000</div>
+<p style="margin-top:.8rem"><a href="https://www.google.com/maps/search/?api=1&amp;query=R%20GLORIA%20168%2C%20Bairro%20JARDIM%20KENNEDY%2C%20SANTA%20CRUZ%20DAS%20PALMEIRAS%20%E2%80%93%20SP%2C%20CEP%2013650-000" target="_blank" rel="noopener" style="color:var(--coral-dark);font-weight:700;text-decoration:none">Ver localização no Google Maps →</a></p>
+</div>
+</div>
+</section>
+<section id="servicos"><div class="container"><div class="section-label">O que fazemos</div>
+<h2>Atividades e CNAEs de MARINA ABACKERLI LOTT</h2>
+<p>Atividades econômicas registradas no CNPJ de <strong>MARINA ABACKERLI LOTT</strong>.</p>
+<ul class="services-list"><li><strong>Atividade Principal:</strong> Envasamento e empacotamento sob contrato <span style="color:var(--coral-dark)">(CNAE 82.92-0-00)</span></li>
+<li style="background:transparent;border:0;padding:.4rem 0 0;margin-top:.6rem"><strong style="color:var(--coral-dark);font-size:.85rem;text-transform:uppercase;letter-spacing:.06em">Atividades Secundárias (CNAE)</strong></li>
+<li><strong>Secundária:</strong> 82.99-7-99 — Outras atividades de serviços prestados principalmente às empresas não especificadas anteriormente</li>
+</ul>
+</div>
+</section>
+<section id="dados"><div class="container"><div class="section-label">Registro público</div>
+<h2>Dados oficiais — MARINA ABACKERLI LOTT</h2>
+<p>Informações cadastrais públicas de <strong>MARINA ABACKERLI LOTT</strong> (CNPJ 32.175.281/0001-00).</p>
+<table><tr><td>Razão Social</td><td>MARINA ABACKERLI LOTT</td></tr>
+<tr><td>CNPJ</td><td>32.175.281/0001-00</td></tr>
+<tr><td>Data de Abertura</td><td>04/12/2018 (desde 2018)</td></tr>
+<tr><td>Porte</td><td>MICRO EMPRESA</td></tr>
+<tr><td>Natureza Jurídica</td><td>Empresário (Individual)</td></tr>
+<tr><td>Opção pelo MEI</td><td>Não</td></tr>
+<tr><td>Capital Social</td><td>R$ 20.000,00</td></tr>
+<tr><td>Situação Cadastral</td><td>ATIVA</td></tr>
+<tr><td>Atividade Principal (CNAE)</td><td>82.92-0-00 — Envasamento e empacotamento sob contrato</td></tr>
+<tr><td>CNAE Secundário 1</td><td>82.99-7-99 — Outras atividades de serviços prestados principalmente às empresas não especificadas anteriormente</td></tr>
+<tr><td>Endereço Completo</td><td>R GLORIA 168, Bairro JARDIM KENNEDY, SANTA CRUZ DAS PALMEIRAS – SP, CEP 13650-000</td></tr>
+<tr><td>Logradouro</td><td>R GLORIA 168</td></tr>
+<tr><td>Bairro</td><td>JARDIM KENNEDY</td></tr>
+<tr><td>Município</td><td>SANTA CRUZ DAS PALMEIRAS</td></tr>
+<tr><td>Estado</td><td>São Paulo</td></tr>
+<tr><td>CEP</td><td>13650-000</td></tr>
+<tr><td>Telefone</td><td>(11) 99999-9999</td></tr>
+<tr><td>E-mail</td><td>contato@rin.com.br</td></tr>
+</table>
+</div>
+</section>
+<section id="quadro"><div class="container"><div class="section-label">Quadro societário</div>
+<h2>Titular de MARINA ABACKERLI LOTT</h2>
+<div class="titular-card"><span class="logo-initial">MA</span><div><strong>MARINA ABACKERLI LOTT</strong><br><span style="color:var(--muted);font-size:.9rem">Empresário (Individual)</span></div>
+</div>
+</div>
+</section>
+<section id="contato"><div class="container"><div class="section-label">Fale conosco</div>
+<h2>Contato — MARINA ABACKERLI LOTT</h2>
+<p>Entre em contato com <strong>MARINA ABACKERLI LOTT</strong> (CNPJ 32.175.281/0001-00). Estamos localizados em SANTA CRUZ DAS PALMEIRAS/SP.</p>
+<div class="contato-grid"><div class="contato-card"><h3>Telefone</h3>
+<div class="big-phone"><a href="tel:+5511999999999">(11) 99999-9999</a></div>
+<p style="margin-top:.4rem;font-size:.88rem">Ligue agora para <strong>MARINA ABACKERLI LOTT</strong></p>
+</div>
+<div class="contato-card"><h3>WhatsApp</h3>
+<p><a href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">Chamar no WhatsApp</a></p>
+<p style="margin-top:.5rem;font-size:.88rem">Atendimento de <strong>MARINA ABACKERLI LOTT</strong></p>
+</div>
+<div class="contato-card"><h3>E-mail</h3>
+<p><a href="mailto:contato@rin.com.br">contato@rin.com.br</a></p>
+</div>
+<div class="contato-card"><h3>Endereço completo</h3>
+<div class="addr-full">R GLORIA 168<br>Bairro JARDIM KENNEDY – SANTA CRUZ DAS PALMEIRAS – SP<br>CEP 13650-000</div>
+<p style="margin-top:.7rem"><a href="https://www.google.com/maps/search/?api=1&amp;query=R%20GLORIA%20168%2C%20Bairro%20JARDIM%20KENNEDY%2C%20SANTA%20CRUZ%20DAS%20PALMEIRAS%20%E2%80%93%20SP%2C%20CEP%2013650-000" target="_blank" rel="noopener">Abrir no Google Maps →</a></p>
+</div>
+</div>
+</div>
+</section>
+<footer><div class="footer-razao"><strong>MARINA ABACKERLI LOTT</strong></div>
+Razão Social: <strong>MARINA ABACKERLI LOTT</strong><br>CNPJ: 32.175.281/0001-00 | Data de Abertura: 04/12/2018 | Porte: MICRO EMPRESA | Situação: ATIVA<br>Endereço completo: R GLORIA 168, Bairro JARDIM KENNEDY, SANTA CRUZ DAS PALMEIRAS – SP, CEP 13650-000<br>Telefone: (11) 99999-9999 | E-mail: contato@rin.com.br<br><br>© 2026 MARINA ABACKERLI LOTT. Todos os direitos reservados.<div class="footer-links"><a href="#" id="privacy-link">Política de Privacidade</a><a href="#home" class="back-top">Voltar ao topo</a></div>
+</footer>
+<div class="modal-overlay" id="privacy-modal"><div class="modal-box"><button class="modal-close" id="modal-close-btn">×</button><h2>Política de Privacidade</h2>
+<p><strong>MARINA ABACKERLI LOTT</strong><br>CNPJ: 32.175.281/0001-00<br>Endereço: R GLORIA 168, Bairro JARDIM KENNEDY, SANTA CRUZ DAS PALMEIRAS – SP, CEP 13650-000</p>
+<h3>1. Finalidade</h3>
+<p>Esta Política descreve como MARINA ABACKERLI LOTT trata dados pessoais.</p>
+<h3>2. Dados Coletados</h3>
+<p>Este site não possui formulário. Dados pessoais só são tratados quando você entra em contato por telefone, WhatsApp ou e-mail (por exemplo, nome e telefone).</p>
+<h3>3. Uso dos Dados</h3>
+<p>Prestação de serviços, comunicação e obrigações legais.</p>
+<h3>4. Direitos (LGPD)</h3>
+<p>O titular pode solicitar acesso, correção e eliminação de dados.</p>
+<h3>5. Contato</h3>
+<p>(11) 99999-9999<br>contato@rin.com.br</p>
+<p style="margin-top:1.2rem;font-size:.8rem">MARINA ABACKERLI LOTT — CNPJ 32.175.281/0001-00 — © 2026</p>
+</div>
+</div>
+<a class="phone-float" href="tel:+5511999999999" aria-label="Ligar">☎</a><a class="wa-float" href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.91-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.04 2C6.5 2 2 6.5 2 12.04c0 1.77.46 3.5 1.34 5.02L2 22l5.07-1.33a10 10 0 0 0 4.97 1.27C17.58 21.94 22 17.5 22 12.04 22 6.5 17.58 2 12.04 2z"/></svg></a><script>document.getElementById("privacy-link").addEventListener("click",function(e){e.preventDefault();
+document.getElementById("privacy-modal").classList.add("active")});
+document.getElementById("modal-close-btn").addEventListener("click",function(){document.getElementById("privacy-modal").classList.remove("active")});
+document.getElementById("privacy-modal").addEventListener("click",function(e){if(e.target.id==="privacy-modal")document.getElementById("privacy-modal").classList.remove("active")});</script>
+</body></html>
